@@ -185,6 +185,7 @@ window.PORTFOLIO = {
       title: "Productivity Tracker",
       summary: "A daily time tracker. You log what you're doing with one click, and it sorts the day into focus, distraction and neutral time.",
       points: [
+        "Tracks each day's activities in categories you set, then splits the time into focus, distraction, and neutral.",
         "Log an activity from a set of categories you can customise, and see it on a timeline through the day.",
         "Shows focus and distraction hours for the day, with an end-of-day summary and a history page.",
         "Built with Next.js and TypeScript and deployed on Vercel."
