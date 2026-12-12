@@ -183,8 +183,12 @@ window.PORTFOLIO = {
     },
     {
       title: "Productivity Tracker",
-      summary: "A web app built with Next.js and TypeScript, deployed on Vercel. [Add one line on what it tracks.]",
-      points: [],
+      summary: "A daily time tracker. You log what you're doing with one click, and it sorts the day into focus, distraction and neutral time.",
+      points: [
+        "Log an activity from a set of categories you can customise, and see it on a timeline through the day.",
+        "Shows focus and distraction hours for the day, with an end-of-day summary and a history page.",
+        "Built with Next.js and TypeScript and deployed on Vercel."
+      ],
       details: "",
       stack: ["TypeScript", "Next.js"],
       role: "Personal project",
