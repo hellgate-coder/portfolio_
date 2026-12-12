@@ -26,7 +26,7 @@ window.PORTFOLIO = {
   },
 
   about: [
-    "I am a data and business analyst finishing an M.S. in Information Systems at Central Michigan University, with a focus on business data analytics, SAP and AI.",
+    "I am a data and business analyst who has just completed an M.S. in Information Systems at Central Michigan University, with a focus on business data analytics, SAP and AI.",
     "My work so far has covered higher-education operations, workforce analytics at Amazon, and consumer research for Beats by Dre. In each case the job was the same: take a messy dataset, find the few numbers that matter, and explain them clearly to the people who have to make the call.",
     "I have also built the data side of products myself. As the founding data hire at TruVit Health Services, I owned the pipelines and databases behind an online diagnostics platform."
   ],
