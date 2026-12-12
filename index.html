@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishesh Kumar Malathkar — Portfolio</title>
+  <meta name="claude:search" content="Personal portfolio of Vishesh Kumar Malathkar, a data and business analyst. Shows experience, projects in analytics, SQL, Power BI, Tableau and AI, education, skills and contact details, with a downloadable résumé. A single-page résumé-style portfolio website.">
+  <meta name="description" content="Portfolio of Vishesh Kumar Malathkar: data and business analytics experience, projects, education, skills and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left column: identity and navigation -->
+    <aside class="side">
+      <a href="#top" class="mark" id="mark" aria-label="Back to top"></a>
+      <h1 class="side-name" id="name"></h1>
+      <p class="side-role" id="role"></p>
+      <p class="side-meta" id="location"></p>
+
+      <nav class="side-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="side-foot">Last updated <span id="updated"></span></p>
+    </aside>
+
+    <!-- Right column: the content -->
+    <main class="main" id="top">
+
+      <section class="hero">
+        <p class="eyebrow" id="availability"></p>
+        <p class="lede" id="headline"></p>
+        <div class="hero-links" id="hero-links"></div>
+      </section>
+
+      <section id="about" class="block">
+        <header class="block-head"><span>01</span><h2>About</h2></header>
+        <div id="about-body" class="prose"></div>
+      </section>
+
+      <section id="experience" class="block">
+        <header class="block-head"><span>02</span><h2>Experience</h2></header>
+        <ol class="timeline" id="experience-list"></ol>
+      </section>
+
+      <section id="projects" class="block">
+        <header class="block-head"><span>03</span><h2>Projects</h2></header>
+        <ul class="projects" id="project-list"></ul>
+      </section>
+
+      <section id="education" class="block">
+        <header class="block-head"><span>04</span><h2>Education</h2></header>
+        <ol class="timeline" id="education-list"></ol>
+      </section>
+
+      <section id="skills" class="block">
+        <header class="block-head"><span>05</span><h2>Skills &amp; Recognition</h2></header>
+        <dl class="skills" id="skill-list"></dl>
+        <ul class="recognition" id="recognition-list"></ul>
+      </section>
+
+      <section id="contact" class="block contact">
+        <header class="block-head"><span>06</span><h2>Contact</h2></header>
+        <p class="contact-line">Got a role, a question or a project in mind? Email is the fastest way to reach me.</p>
+        <a class="big-mail" id="mail" href="#"></a>
+        <div class="contact-links" id="contact-links"></div>
+      </section>
+
+      <footer class="foot">
+        <span id="foot-name"></span>
+        <span>Built by hand, no template.</span>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

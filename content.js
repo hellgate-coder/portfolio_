@@ -1,0 +1,233 @@
+/*
+  ============================================================
+  YOUR CONTENT LIVES HERE
+  ------------------------------------------------------------
+  Edit the text in quotes. Keep the commas and brackets as they are.
+  Add a project or job? Copy one block, paste it under the others,
+  and fill it in. Anything left as "" (empty) is hidden on the page.
+  ============================================================
+*/
+
+window.PORTFOLIO = {
+  person: {
+    name: "VISHESH KUMAR MALATHKAR",
+    initials: "VK",
+    headline: "Data and business analyst who turns messy operational data into decisions leaders actually act on.",
+    role: "Data & Business Analyst · SAP & AI",
+    location: "United States",
+    email: "visheshkumarmalathkar@gmail.com",
+    phone: "(989) 906-4238",
+    github: "https://github.com/hellgate-coder",
+    linkedin: "https://www.linkedin.com/in/vishesh-kumar-m/",
+    website: "",
+    resume: "resume.pdf",
+    availability: "Open to full-time roles",
+    updated: "December 2026"
+  },
+
+  about: [
+    "I am a data and business analyst finishing an M.S. in Information Systems at Central Michigan University, with a focus on business data analytics, SAP and AI.",
+    "My work so far has covered higher-education operations, workforce analytics at Amazon, and consumer research for Beats by Dre. In each case the job was the same: take a messy dataset, find the few numbers that matter, and explain them clearly to the people who have to make the call.",
+    "I have also built the data side of products myself. As the founding data hire at TruVit Health Services, I owned the pipelines and databases behind an online diagnostics platform."
+  ],
+
+  experience: [
+    {
+      company: "Central Michigan University",
+      role: "Data Analyst, Residence Life Moving Crew",
+      type: "Part-time",
+      period: "Jan 2025 – Dec 2026",
+      location: "Mount Pleasant, MI",
+      points: [
+        "Managed and analyzed accommodation data for 5,000+ students, cutting room assignment errors by 8% and improving inventory tracking accuracy by 7%.",
+        "Cut the monthly operating budget by 10% through data-driven cost analysis, and saved 5% on event budgets by renegotiating vendor and resource allocations.",
+        "Lowered repair costs by 15% year over year and reduced recurring damage incidents by 10% through maintenance tracking, root-cause analysis and predictive analysis.",
+        "Partnered with 6+ departments to build cost expectation models, improving budget forecast accuracy by 9% and planning efficiency by 8%."
+      ]
+    },
+    {
+      company: "Amazon",
+      role: "Remote Operational Strategy & People Analytics Externship",
+      type: "Externship",
+      period: "Dec 2025 – Mar 2026",
+      location: "Remote",
+      points: [
+        "Analyzed 50K+ workforce records across 8 operational metrics for 3 distribution centers, uncovering $2M in productivity loss from shift handoff delays. Presented the findings to senior leadership, which led to a revised scheduling protocol.",
+        "Built a cohort-based segmentation framework using qualitative coding on 1,200+ employee responses across 12 cohorts, to target retention efforts at high-risk groups.",
+        "Designed an attrition-risk scoring algorithm that ranks workforce segments using 15+ variables, including tenure, performance and sentiment. It flagged 3 critical cohorts behind 40% of voluntary turnover.",
+        "Built 4 executive Tableau dashboards on productivity KPIs. The VP of Operations used them weekly for $5M+ in quarterly labor allocation decisions."
+      ]
+    },
+    {
+      company: "Beats by Dre",
+      role: "Remote Data Analytics Externship",
+      type: "Externship",
+      period: "Apr 2026 – Jul 2026",
+      location: "Remote",
+      points: [
+        "Led mixed-methods research on 2,000+ Gen Z consumer surveys and 5,000+ social media mentions to find audio device preference trends and brand perception gaps.",
+        "Ran sentiment analysis with Python (NLTK, TextBlob) and Google Gemini across 12 audio brands, sorting 8,000+ comments by sentiment and product feature.",
+        "Presented an interactive Power BI dashboard to executives. It identified 3 perception gaps that shaped a Gen Z engagement strategy and a $500K campaign budget."
+      ]
+    },
+    {
+      company: "TruVit Health Services",
+      role: "Data Engineer, Founding Data Hire",
+      type: "Full-time",
+      period: "Jan 2023 – Nov 2025",
+      location: "Hyderabad, India",
+      points: [
+        "Owned the online data platform for a diagnostics startup as its early data hire, covering home collection, lab testing, reporting and patient notifications.",
+        "Built and maintained data pipelines for real-time home diagnostic orders and patient scheduling. Cut report generation latency to meet a 6-hour delivery SLA.",
+        "Built automated ETL pipelines that bring together lab databases, prescription uploads and mobile app booking logs, covering 650+ diagnostic tests.",
+        "Designed relational schemas and optimized complex SQL behind executive dashboards for daily test volume, franchise performance and turnaround time.",
+        "Set up validation and monitoring so data stayed at 99.9% integrity across health records, results and customer notifications.",
+        "Built real-time order tracking and notifications for the Android and iOS apps, plus dispatch logic that matches each home collection to the nearest franchise centre within a 3 km grid."
+      ]
+    }
+  ],
+
+  // Your best work first. Each project has a short summary and optional bullet points.
+  // `status`: "live", "in progress", "archived", or "" to hide the tag.
+  projects: [
+    {
+      title: "AI-Powered Document Intelligence System",
+      summary: "A retrieval system that lets a research team search large document collections by meaning, not just keywords.",
+      points: [
+        "Built a RAG pipeline on GPT-4o and ChromaDB with semantic similarity search over 5,000+ document pages, reaching 92% retrieval accuracy.",
+        "Designed the chunking strategy (500-token overlap) and embeddings, producing 12K+ vectors.",
+        "Cut average search time by 60%, from 15 minutes to 6, in a 2-week pilot with 8 active users."
+      ],
+      details: "",
+      stack: ["Python", "LangChain", "OpenAI API", "ChromaDB", "FastAPI"],
+      role: "Solo project",
+      year: "2025",
+      status: "",
+      links: { live: "", repo: "", writeup: "" }
+    },
+    {
+      title: "Employee Sentiment & Retention Risk Platform",
+      summary: "An analytics platform that scores employee reviews to show where retention risk is building, by job function and by company.",
+      points: [
+        "Processed 50K+ Glassdoor reviews from 200 tech companies, using LLM-based sentiment classification through the OpenAI API.",
+        "Built an AI-assisted cohort scoring algorithm across 15 job functions. It found work-life balance to be the top friction point for engineers, at 42% negative sentiment.",
+        "Designed a normalized MySQL schema and REST APIs, plus an interactive dashboard so HR teams can compare risk by function and company."
+      ],
+      details: "",
+      stack: ["Python", "OpenAI API", "MySQL", "Scikit-learn", "React", "Node.js"],
+      role: "Solo project",
+      year: "2025",
+      status: "",
+      links: { live: "", repo: "", writeup: "" }
+    },
+    {
+      title: "Insurance Claims Fraud Detection Pipeline",
+      summary: "An ETL pipeline and anomaly detection system that flags suspicious insurance claims for investigation.",
+      points: [
+        "Built an ETL pipeline in Python and SQL that loads 2M+ claim records from 3 legacy systems (CSV, JSON, XML) into a PostgreSQL warehouse.",
+        "Implemented statistical anomaly detection on claim amounts, frequency and provider behavior. It flagged 1,200 high-risk claims, 15% more than the previous manual process found.",
+        "Built Power BI dashboards with drill-down by region, provider and claim type. The fraud investigation team uses them daily."
+      ],
+      details: "",
+      stack: ["Python", "SQL", "PostgreSQL", "Power BI"],
+      role: "Project",
+      year: "2025",
+      status: "",
+      links: { live: "", repo: "", writeup: "" }
+    },
+    {
+      title: "Enterprise Process Mining & Optimization",
+      summary: "A Celonis process-mining study of a 1,100+ case device-repair workflow, with recommendations to cut rework.",
+      points: [
+        "Mapped 60 case variants and found the analysis stage (about 23 min) was the main bottleneck.",
+        "Found a 27% rework rate: 50% for simple repairs and 14% for complex ones. Linked certain defect types to rework probability above 50%.",
+        "Showed only 14% compliance with the customer-notification SLA. Rework loops raised average throughput time from 66.6 to 85.3 minutes.",
+        "Built a dashboard benchmarking 6 technicians on throughput against rework, to support skill-based routing. Delivered 5 improvement recommendations."
+      ],
+      details: "",
+      stack: ["Celonis", "PQL", "Process Explorer", "Variant Explorer"],
+      role: "Coursework, Enterprise Systems Management",
+      year: "2025",
+      status: "",
+      links: { live: "", repo: "", writeup: "" }
+    },
+    {
+      title: "Computer Vision Virtual Try-On System",
+      summary: "A real-time AR prototype that places garments over a person's body on camera.",
+      points: [
+        "Processed video at 30 FPS with under 100 ms latency, using face detection (Haar Cascades) and pose estimation to anchor garments to body landmarks.",
+        "Reached 85% user satisfaction in pilot testing with 25 users."
+      ],
+      details: "",
+      stack: ["Python", "OpenCV", "Computer Vision"],
+      role: "Project",
+      year: "",
+      status: "",
+      links: { live: "", repo: "", writeup: "" }
+    }
+    ,
+    {
+      title: "YouTube & Spotify Data Analysis",
+      summary: "An analysis of listening and viewing behaviour on YouTube and Spotify, to find content trends and engagement patterns.",
+      points: [
+        "Prepared and cleaned the data in Python (Pandas, NumPy, Matplotlib).",
+        "Stored the data in MySQL and queried it with SQL.",
+        "Built visual reports in Tableau and Power BI for stakeholders to explore."
+      ],
+      details: "",
+      stack: ["Python", "SQL", "MySQL", "Tableau", "Power BI"],
+      role: "Personal project",
+      year: "2026",
+      status: "",
+      links: { live: "", repo: "https://github.com/hellgate-coder/youtube-spotify-data-analysis", writeup: "" }
+    },
+    {
+      title: "Productivity Tracker",
+      summary: "A web app built with Next.js and TypeScript, deployed on Vercel. [Add one line on what it tracks.]",
+      points: [],
+      details: "",
+      stack: ["TypeScript", "Next.js"],
+      role: "Personal project",
+      year: "2026",
+      status: "live",
+      links: { live: "https://productivity-tracker-ecru-zeta.vercel.app", repo: "https://github.com/hellgate-coder/productivity-tracker", writeup: "" }
+    }
+  ],
+
+  education: [
+    {
+      school: "Central Michigan University",
+      degree: "M.S. Information Systems · Business Data Analytics, SAP & AI",
+      period: "Jan 2025 – Dec 2026 · Completed",
+      location: "Mount Pleasant, MI",
+      notes: "GPA 3.89 / 4.0 · Coursework: Database Management, Business Analytics, Data Visualization, Statistical Analysis, Machine Learning, Predictive Modeling, SAP Enterprise Systems, Enterprise Systems Management (SAP/Celonis)"
+    },
+    {
+      school: "Vidya Jyothi Institute of Technology",
+      degree: "B.Tech, Computer Science Engineering",
+      period: "2022 – 2024",
+      location: "Hyderabad, India",
+      notes: "Full-stack development, SQL, computer networks, operating systems"
+    }
+  ],
+
+  // Grouped skills. Only list what you can talk about in an interview.
+  skills: {
+    "Analytics": ["Python (Pandas, NumPy, Scikit-learn, Statsmodels)", "R", "SQL (CTEs, window functions, query optimization)", "Predictive modeling, forecasting, A/B testing"],
+    "BI": ["Power BI (DAX, Power Query)", "Tableau", "Looker Studio", "Excel (PivotTables, XLOOKUP, what-if modeling)"],
+    "Data & Cloud": ["ETL pipelines", "Data warehousing", "PostgreSQL, MySQL, MongoDB", "AWS (Lambda, S3, RDS), Azure, GCP"],
+    "ERP & Process": ["Celonis (Process Explorer, PQL)", "SAP Analytics Cloud, SAP S/4HANA fundamentals", "Lean / Six Sigma fundamentals"],
+    "AI & ML": ["LLM application development","LangChain, LlamaIndex, OpenAI API, Anthropic Claude API", "RAG pipelines, vector databases (Pinecone, ChromaDB)", "TensorFlow, PyTorch, NLP (NLTK, spaCy)"],
+    "Web": ["TypeScript, JavaScript", "HTML, CSS", "React, Next.js, Node.js"],
+    "Tools": ["Git / GitHub, Jira, Agile / Scrum", "Power Automate, Jupyter", "FERPA-compliant data management, GDPR / CCPA awareness"]
+  },
+
+  // Certifications and programs. Leave [] if none.
+  recognition: [
+    { title: "AWS Certified Cloud Practitioner", by: "Amazon Web Services", year: "" },
+    { title: "Google Data Analytics Professional Certificate", by: "Google", year: "" },
+    { title: "Microsoft Certified: Data Analyst Associate", by: "Microsoft", year: "" },
+    { title: "Tableau Certified Data Analyst", by: "Tableau", year: "" },
+    { title: "McKinsey Forward Program, Core Skills", by: "McKinsey.org · Completed Dec 5, 2026", year: "" }
+  ]
+};
