@@ -74,7 +74,7 @@ window.PORTFOLIO = {
       company: "TruVit Health Services",
       role: "Data Engineer, Founding Data Hire",
       type: "Full-time",
-      period: "Jan 2023 – Nov 2025",
+      period: "Jan 2024 – Nov 2024",
       location: "Hyderabad, India",
       points: [
         "Owned the online data platform for a diagnostics startup as its early data hire, covering home collection, lab testing, reporting and patient notifications.",
