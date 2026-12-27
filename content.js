@@ -285,6 +285,21 @@ window.PORTFOLIO = {
       year: "2026",
       status: "",
       links: { live: "", repo: "https://github.com/hellgate-coder/msis-titanic-neural-network", writeup: "" }
+    },
+    {
+      title: "CMU After Hours Food Service",
+      summary: "A Streamlit and MySQL app that redistributes surplus Central Michigan University dining food to students for same-night pickup.",
+      points: [
+        "Role-based access for students, dining staff and administrators, with PBKDF2 password hashing and persistent login sessions.",
+        "Students reserve up to two servings and get a QR pickup code. Staff post food, manage orders and verify pickups.",
+        "Transaction-safe inventory claims, so each reservation is checked against stock. Administrators see analytics by date and dining hall, with CSV export."
+      ],
+      details: "",
+      stack: ["Python", "Streamlit", "MySQL", "Pandas", "Altair"],
+      role: "Group project, master's final project",
+      year: "2026",
+      status: "",
+      links: { live: "", repo: "https://github.com/hellgate-coder/cmu-after-hours-food-service", writeup: "" }
     }
   ],
 
