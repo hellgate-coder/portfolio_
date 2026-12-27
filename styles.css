@@ -82,6 +82,19 @@ p { margin: 0; }
 }
 .mark:hover { transform: rotate(0deg); background: var(--ink); color: var(--paper); }
 
+/* Profile photo: replaces the monogram when content.js sets `photo` */
+.mark.has-photo {
+  width: 120px;
+  height: 120px;
+  border: none;
+  border-radius: 50%;
+  overflow: hidden;
+  padding: 0;
+  transform: none;
+}
+.mark.has-photo:hover { background: none; transform: none; }
+.mark.has-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
+
 .side-name {
   margin-top: 36px;
   font-size: 40px;

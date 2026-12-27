@@ -12,6 +12,7 @@ window.PORTFOLIO = {
   person: {
     name: "VISHESH KUMAR MALATHKAR",
     initials: "VK",
+    photo: "profile.jpg",
     headline: "Data and business analyst who turns messy operational data into decisions leaders actually act on.",
     role: "Data & Business Analyst · SAP & AI",
     location: "United States",
@@ -196,6 +197,66 @@ window.PORTFOLIO = {
       year: "2026",
       status: "live",
       links: { live: "https://productivity-tracker-ecru-zeta.vercel.app", repo: "https://github.com/hellgate-coder/productivity-tracker", writeup: "" }
+    },
+    {
+      title: "Finance AI: Personal Finance Intelligence Platform",
+      summary: "A personal finance platform that tracks transactions and answers questions about spending with an LLM, using semantic retrieval to keep prompts small.",
+      points: [
+        "Built a FastAPI and SQLite backend for transaction management and category-based spending summaries.",
+        "Added retrieval-based Q&A: transactions are embedded into a FAISS index, and only the most relevant ones are sent to the OpenAI API, which cuts token use and grounds the answers.",
+        "Generates spending analysis, including spending patterns, budget suggestions and unusual trend detection."
+      ],
+      details: "",
+      stack: ["Python", "FastAPI", "SQLite", "FAISS", "OpenAI API"],
+      role: "Personal project",
+      year: "2026",
+      status: "live",
+      links: { live: "https://wallet-whisperer-94.lovable.app", repo: "https://github.com/hellgate-coder/finance-ai-platform", writeup: "" }
+    },
+    {
+      title: "React Analytics Dashboard",
+      summary: "A React and Vite dashboard for portfolio, price and transaction data, with side navigation and separate Dashboard, Transaction and Support pages.",
+      points: [
+        "Dashboard page with portfolio, price and transaction sections, built from reusable card components.",
+        "Transaction page with a table view, plus a Support page with contact cards.",
+        "Responsive layout with a sidebar, a top navigation bar and a mobile drawer."
+      ],
+      details: "",
+      stack: ["React", "Vite", "JavaScript"],
+      role: "Personal project",
+      year: "2024",
+      status: "live",
+      links: { live: "https://hellgate-coder.github.io/react-dashboard/", repo: "https://github.com/hellgate-coder/react-dashboard", writeup: "" }
+    },
+    {
+      title: "Telco Customer Churn: Five ML Classifiers",
+      summary: "A benchmark of five machine-learning classifiers that predict which telecom customers will churn, weighing the cost of missed churners against unnecessary retention offers.",
+      points: [
+        "Cleaned and encoded 7,032 customer records into 40 features, with a stratified 80/20 train-test split.",
+        "Compared Logistic Regression, KNN, Decision Tree, Random Forest and a neural network on accuracy, precision, recall, F1 and ROC-AUC.",
+        "Logistic Regression had the best F1 score (0.609), and it tied with Random Forest for the top ROC-AUC (0.836)."
+      ],
+      details: "",
+      stack: ["Python", "pandas", "scikit-learn", "Jupyter"],
+      role: "Coursework, M.S. Information Systems (BIS 581)",
+      year: "2026",
+      status: "",
+      links: { live: "", repo: "https://github.com/hellgate-coder/msis-telco-customer-churn", writeup: "" }
+    },
+    {
+      title: "Health Insurance Charges: Multiple Linear Regression",
+      summary: "An OLS regression of US health insurance charges that finds smoking, age, BMI and dependents to be the significant predictors.",
+      points: [
+        "Smokers average $32,050 in charges against $8,434 for non-smokers.",
+        "The final model reached R-squared 0.741 on training data and 0.769 on test data.",
+        "Checked multicollinearity with VIF; every predictor stayed below 10 on both sets."
+      ],
+      details: "",
+      stack: ["Python", "statsmodels", "scikit-learn", "pandas"],
+      role: "Coursework, M.S. Information Systems (BIS 581)",
+      year: "2026",
+      status: "",
+      links: { live: "", repo: "https://github.com/hellgate-coder/msis-insurance-charges-regression", writeup: "" }
     }
   ],
 

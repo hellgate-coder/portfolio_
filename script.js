@@ -29,7 +29,15 @@
 
   // Identity
   var initials = p.initials || p.name.split(" ").map(function (w) { return w[0]; }).join("").slice(0, 2);
-  $("mark").textContent = initials;
+  if (p.photo) {
+    var img = el("img", "", "");
+    img.src = p.photo;
+    img.alt = p.name;
+    $("mark").classList.add("has-photo");
+    $("mark").appendChild(img);
+  } else {
+    $("mark").textContent = initials;
+  }
   $("name").textContent = p.name;
   $("role").textContent = p.role;
   $("location").textContent = p.location;
