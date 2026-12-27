@@ -93,7 +93,7 @@ p { margin: 0; }
   transform: none;
 }
 .mark.has-photo:hover { background: none; transform: none; }
-.mark.has-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
+.mark.has-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 42%; display: block; }
 
 .side-name {
   margin-top: 36px;
@@ -493,4 +493,115 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* ------------------------------------------------------------
+   Visual upgrade: a dark identity panel, warmer background,
+   numbered section badges and card-style projects
+   ------------------------------------------------------------ */
+:root {
+  --teal: #1d6b67;
+  --teal-soft: #d5e9e5;
+  --card: #fffdf7;
+}
+
+body {
+  background:
+    radial-gradient(1000px 520px at 92% -8%, #f1d3c2 0%, transparent 60%),
+    radial-gradient(860px 480px at -8% 108%, #cfe4df 0%, transparent 58%),
+    var(--paper);
+  background-attachment: fixed;
+}
+
+/* Identity panel: dark, with the cream text */
+.side {
+  background: var(--ink);
+  color: var(--paper);
+  border-right: none;
+}
+.side-name { color: var(--paper); }
+.side-role { color: #e8c7a6; }
+.side-meta, .side-foot { color: #9f978a; }
+.side-nav a { color: #cfc6b2; border-bottom-color: #3b362e; }
+.side-nav a:hover { color: #f2b49a; }
+
+.mark { border-color: var(--paper); color: var(--paper); }
+.mark:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.mark.has-photo { box-shadow: 0 0 0 4px var(--ink), 0 0 0 6px var(--accent); }
+
+/* Hero */
+.eyebrow {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #7a2a18;
+}
+.lede { font-size: 50px; }
+.btn { border-radius: 999px; padding: 12px 22px; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -10px rgba(31, 28, 23, 0.55); }
+
+/* Sections: numbered badges instead of plain numbers */
+.block { border-top: none; padding-top: 64px; }
+.block-head { align-items: center; }
+.block-head span {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 12px;
+}
+.block-head h2 { font-size: 34px; }
+
+/* Timeline cards */
+.entry {
+  border-top: none;
+  margin-top: 16px;
+  padding: 22px 26px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.entry:first-child { padding-top: 22px; }
+.entry:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -24px rgba(31, 28, 23, 0.4); }
+.when { color: var(--teal); }
+.tag { background: var(--teal-soft); color: var(--teal); border-color: transparent; border-radius: 999px; }
+
+/* Project cards */
+.project {
+  margin-top: 18px;
+  padding: 28px 30px 30px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.project:first-child { padding-top: 28px; }
+.project:hover { transform: translateY(-3px); box-shadow: 0 22px 44px -26px rgba(31, 28, 23, 0.45); }
+.project-summary { color: var(--ink); }
+.stack { color: var(--teal); }
+.num { color: var(--accent); }
+.status.s-live { background: var(--teal-soft); color: var(--teal); }
+
+/* Skills and recognition */
+.skills dt { color: var(--teal); }
+.recognition li { border-top: 1px dashed var(--rule); }
+.rec-title { font-weight: 500; }
+
+/* Contact */
+.big-mail { color: var(--accent); }
+.big-mail:hover { color: var(--ink); }
+.contact-links a:hover { color: var(--teal); border-color: var(--teal); }
+
+/* Scroll reveal, only when the page script runs */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 900px) {
+  .side { background: var(--ink); }
+  .lede { font-size: 40px; }
 }

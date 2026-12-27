@@ -162,4 +162,21 @@
     var body = sec.querySelector("ol, ul, dl");
     if (!body || !body.children.length) sec.remove();
   });
+
+  // Scroll reveal: sections fade in as they enter the view
+  document.documentElement.classList.add("js");
+  var revealTargets = document.querySelectorAll(".hero, .block");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealTargets.forEach(function (node) { node.classList.add("reveal"); io.observe(node); });
+  } else {
+    revealTargets.forEach(function (node) { node.classList.add("in"); });
+  }
 })();
