@@ -257,6 +257,34 @@ window.PORTFOLIO = {
       year: "2026",
       status: "",
       links: { live: "", repo: "https://github.com/hellgate-coder/msis-insurance-charges-regression", writeup: "" }
+    },
+    {
+      title: "Titanic Survival with a Decision Tree",
+      summary: "A depth-2 decision tree that predicts Titanic survival from sex and passenger class, with an interpretation of what drove survival.",
+      points: [
+        "Sex was the strongest predictor: 74% of women survived against 19% of men. Feature importance was 0.754 for sex and 0.246 for class.",
+        "Reached 77.65% test accuracy (139 of 179), with only 2 false positives."
+      ],
+      details: "",
+      stack: ["Python", "pandas", "scikit-learn", "Jupyter"],
+      role: "Coursework, M.S. Information Systems (BIS 581)",
+      year: "2026",
+      status: "",
+      links: { live: "", repo: "https://github.com/hellgate-coder/msis-titanic-decision-tree", writeup: "" }
+    },
+    {
+      title: "Titanic Survival with a Neural Network",
+      summary: "A small Keras neural network that predicts Titanic survival from age and fare, tuned with a grid search over batch size and epochs.",
+      points: [
+        "Built a 9-parameter network with two hidden ReLU units and grid-searched batch size and epochs.",
+        "Reached 64.6% test accuracy on 268 held-out passengers, against 66.8% on the training data."
+      ],
+      details: "",
+      stack: ["Python", "TensorFlow / Keras", "pandas", "scikit-learn"],
+      role: "Coursework, M.S. Information Systems (BIS 581)",
+      year: "2026",
+      status: "",
+      links: { live: "", repo: "https://github.com/hellgate-coder/msis-titanic-neural-network", writeup: "" }
     }
   ],
 
